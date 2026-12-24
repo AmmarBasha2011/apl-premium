@@ -1,0 +1,20 @@
+{
+  "name": "premium",
+  "package": "acrome-premium",
+  "version": "1.0.0",
+  "title": "مكتبة premium للغة APL",
+  "description": "مكتبة premium للغة APL. كلمات عربية للغة APL تلف حزمة premium.",
+  "entry": "premium_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acrome-premium"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "premium"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-premium"
+}
